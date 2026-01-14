@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  background: #0f0f14;
+  color: #fff;
+}
+
+.sidebar {
+  width: 220px;
+  background: #151520;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+  cursor: pointer;
+  color: #bbb;
+}
+
+.sidebar li:hover {
+  color: #fff;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #1d1d2b;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #333;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  background: #1d1d2b;
+  color: #ccc;
+  border: none;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #4f46e5;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.settings li {
+  margin-bottom: 10px;
+}
+.flow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #151520;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.flow-step {
+  background: #1d1d2b;
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 140px;
+}
+
+.flow-step h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.flow-step p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.flow span {
+  font-size: 20px;
+  color: #666;
+}
+
+.flow-step.highlight {
+  border: 1px solid #4f46e5;
+}
+.muted {
+  font-size: 12px;
+  color: #888;
+  margin-top: 6px;
+}
